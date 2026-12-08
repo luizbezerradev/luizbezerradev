@@ -1,4 +1,4 @@
-# <samp>Luiz Bezerra</samp> <img src="https://github.com/bezerraluiz/BezerraLuiz/blob/main/assets/shadow%20gif.gif" width="40px" height="40px">
+# <samp>Luiz Antônio P C Bezerra</samp> <img src="https://github.com/bezerraluiz/BezerraLuiz/blob/main/assets/shadow%20gif.gif" width="40px" height="40px">
 
 <img width="1278" height="406" alt="image" src="https://github.com/user-attachments/assets/b5ec4f74-e396-4d2a-a88a-7a109e4241fd" />
 
