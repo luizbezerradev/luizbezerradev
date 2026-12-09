@@ -7,7 +7,7 @@
 
 ## <samp>Hello World!</samp> <img src="https://github.com/bezerraluiz/BezerraLuiz/blob/main/assets/earth.gif" width="22px" height="22px">
 
-<samp>I'm Luiz Bezerra, I'm __Brazilian__ 🇧🇷, currently a __Full Stack Developer__, passionate about solving problems with technology and creating different solutions.
+<samp>I'm Luiz Antônio P C Bezerra, I'm __Brazilian__ 🇧🇷, currently a __Software Engineer__, passionate about solving problems with technology and creating different solutions.
 
 <samp>I'm also a __content creator__, I talk about technology, programming, tips and much more. I always try to help people as much as possible.</samp>
 
@@ -17,6 +17,6 @@
 - 🏡&nbsp;<samp>I love spending time with my girlfriend and my family, they mean everything to me.</samp>
 - 🏋️&nbsp;<samp>Passionate about gym.</samp>
 - 🎸&nbsp;<samp>Passionate about music, programming while listening to something is pleasurable.</samp>
-- 👨‍🎓&nbsp;<samp>My academic life [__here!__](https://github.com/bezerraluiz/list-of-courses-certifications)</samp>
+- 👨‍🎓&nbsp;<samp>My academic life [__here!__](https://github.com/luizbezerradev/list-of-courses-certifications)</samp>
 
 ---
